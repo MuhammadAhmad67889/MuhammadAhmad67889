@@ -76,4 +76,4 @@ I built it because I kept losing track of freelance work in spreadsheets. It sta
 [![Email](https://img.shields.io/badge/Email-muhammadahmad.codes@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhammadahmad.codes@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-MuhammadAhmad67889-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MuhammadAhmad67889)
 
-If you're hiring for a web developer role or need a freelance build, send me an email and tell me what you're trying to ship. Iv='ll reply with what I can do, what it would take, and an honest timeline.
+If you're hiring for a web developer role or need a freelance build, send me an email and tell me what you're trying to ship. I'll reply with what I can do, what it would take, and an honest timeline.
