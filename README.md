@@ -6,36 +6,21 @@
 
 <p align="left"><img src="https://komarev.com/ghpvc/?username=MuhammadAhmad67889&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /></p>
 
-I'm a recent graduate and web developer in Rawalpindi / Islamabad, Pakistan. I've spent the last two years building real projects — not just following tutorials. I like work I can show running: a live link, tests that pass, and a README that says what is still rough.
+I'm a recent graduate and web developer in Rawalpindi / Islamabad, Pakistan. I build web apps with Next.js and TypeScript, and I contribute to open source.
 
-## 🚀 What I'm building now
+## Projects
 
-**[ClientDesk](https://github.com/MuhammadAhmad67889/clientdesk)** — a freelance client and invoice manager.
+**[DSA Learning Studio](https://github.com/MuhammadAhmad67889/dsa-learning-studio)** — lessons, algorithm visualizations, coding problems, and quizzes. [Live](https://dsa-learning-studio-jet.vercel.app)
 
-- Next.js + TypeScript, Prisma + Postgres, with signup/login and per-user data
-- Clients, invoices with line items, tax and discount, partial payments, recurring invoices, and invoice PDF export
-- Payments and analytics pages, password change, audit log, and data export
-- Live demo: https://clientdesk-muhammadahmad67889s-projects.vercel.app/
+**[System Design Studio](https://github.com/MuhammadAhmad67889/system-design-studio)** — short lessons and simulations for learning how systems scale. [Live](https://system-design-studio-five.vercel.app/)
 
-I built it because I kept losing track of freelance work in spreadsheets. It started as a local demo and grew into a deployed app with a real database and authentication — I learned Prisma and auth as I went.
+**[ClientDesk](https://github.com/MuhammadAhmad67889/clientdesk)** — clients, invoices, payments, and PDFs for freelance work. [Live](https://clientdesk-muhammadahmad67889s-projects.vercel.app/)
 
-**[SyncBoard](https://github.com/MuhammadAhmad67889/syncboard)** — a real-time collaborative whiteboard.
+**[SyncBoard](https://github.com/MuhammadAhmad67889/syncboard)** — a collaborative whiteboard built with React and Yjs. The web app is live; the sync server is currently down. [Live](https://syncboard-chi-sable.vercel.app/)
 
-- React + TypeScript, Yjs sync over WebSockets, JWT auth, per-user undo
-- Sticky notes, shapes, connectors, image upload, snapshots, timed voting, present mode
-- Live demo: https://syncboard-chi-sable.vercel.app/
+**[Inboxora](https://github.com/MuhammadAhmad67889/inboxora)** — a shared WhatsApp support inbox with AI reply drafts. AI is in demo mode for now. [Live](https://inboxora.vercel.app/)
 
-**[Inboxora](https://github.com/MuhammadAhmad67889/inboxora)** — a WhatsApp AI support inbox for small businesses.
-
-- AI drafts replies from the business's own FAQ and cites the entry it used; a person approves every send
-- Shared inbox with search, tags, priorities, internal notes, quick replies, and analytics
-- Live demo: https://inboxora.vercel.app/
-
-**[CareerCraft](https://github.com/MuhammadAhmad67889/careercraft)** — an AI career platform.
-
-- Resume builder, job matching with a transparent score breakdown, ATS analysis, cover letters, application tracker, mock interviews, and roadmaps
-- 148 automated tests; AI features run in a clearly labelled demo mode until a model key is added
-- Live demo: https://careercraft-blue.vercel.app/
+**[CareerCraft](https://github.com/MuhammadAhmad67889/careercraft)** — resume, job matching, cover letter, and interview practice tools. AI is in demo mode for now. [Live](https://careercraft-blue.vercel.app/)
 
 ## 🛠️ Tech stack
 
