@@ -6,7 +6,7 @@
 
 <p align="left"><img src="https://komarev.com/ghpvc/?username=MuhammadAhmad67889&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /></p>
 
-I'm a recent graduate and web developer in Rawalpindi / Islamabad, Pakistan. I build web apps with Next.js and TypeScript, and I contribute to open source.
+I'm a recent graduate and web developer in Rawalpindi / Islamabad, Pakistan. I build web apps with Next.js and TypeScript and data tools in Python, and I contribute to open source.
 
 ## Projects
 
@@ -21,6 +21,16 @@ I'm a recent graduate and web developer in Rawalpindi / Islamabad, Pakistan. I b
 **[Inboxora](https://github.com/MuhammadAhmad67889/inboxora)** — a shared WhatsApp support inbox with AI reply drafts. AI is in demo mode for now. [Live](https://inboxora.vercel.app/)
 
 **[CareerCraft](https://github.com/MuhammadAhmad67889/careercraft)** — resume, job matching, cover letter, and interview practice tools. AI is in demo mode for now. [Live](https://careercraft-blue.vercel.app/)
+
+**[Dukaan Data Audit](https://github.com/MuhammadAhmad67889/dukaan-data-audit)** — checks shop sales data for mistakes and shows which customers are worth keeping. [Live](https://dukaan-data-audit.vercel.app)
+
+**[Machine-Failure Triage](https://github.com/MuhammadAhmad67889/machine-failure-triage)** — scores machine runs by failure risk so the riskiest get inspected first. Demo data is synthetic. [Live](https://machine-failure-triage.vercel.app)
+
+**[Lahore Next-Day Heat](https://github.com/MuhammadAhmad67889/lahore-next-day-heat)** — estimates tomorrow's maximum temperature two ways and shows where the model loses. [Live](https://lahore-next-day-heat.vercel.app)
+
+**[Customer Churn Prediction](https://github.com/MuhammadAhmad67889/customer-churn-prediction)** — ranks customers by churn risk so retention effort goes to the right people first. Built on fictional sample data. [Live](https://customer-churn-prediction-eosin-ten.vercel.app)
+
+**[VisionOps](https://github.com/MuhammadAhmad67889/visionops)** — detects objects in the browser and turns zone crossings into incidents to work through. Not deployed yet.
 
 ## 🛠️ Tech stack
 
